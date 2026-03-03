@@ -1,6 +1,6 @@
 # FotoSocketIOS
 
-## Sobre o projeto (pra que serve)
+## Sobre o projeto 
 
 O **FotoSocketIOS** é um sistema simples que envia uma foto do **celular iOS** para um **notebook/computador** na mesma rede.
 
@@ -50,7 +50,7 @@ Passos:
 ```bash
 cd server
 python3 -m venv .venv
-source .venv/bin/activate      # no Windows: .venv\Scripts\activate
+source .venv/bin/activate      
 pip install -r requirements.txt
 python server.py
 ```
@@ -89,4 +89,4 @@ Passos:
    - O servidor salva a imagem em `server/received/`.
    - Você pode abrir os arquivos `.jpg` dessa pasta para visualizar as fotos recebidas.
 
-Com isso, qualquer pessoa que abrir o repositório entende rapidamente **o que é**, **para que serve**, **como compilar** e **como usar** o sistema.
+
